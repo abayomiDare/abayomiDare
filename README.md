@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm a dedicated Software Engineer with a focus on backend technologies. I enjoy building robust, scalable applications that solve real-world problems. I specialize in Python, JavaScript, Django, Flask, and more.
+I'm a dedicated Software Engineer. I enjoy building robust, scalable applications that solve real-world problems. I specialize in Python, JavaScript, Django, Flask, and more.
 
 ## Skills
 
