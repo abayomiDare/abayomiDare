@@ -1,23 +1,36 @@
-### Hi there! 👋 I'm Oguntuga Oluwadamilare. Welcome to my GitHub
+# Hi, I'm Oluwadamilare Oguntuga 👋
 
-## About Me
+I am a **Senior Full Stack Engineer** and **System Architect** with over 6 years of experience. I specialize in building scalable, secure, and user-centric FinTech platforms. I enjoy bridging the gap between complex backend systems and intuitive frontend experiences to deliver real-world impact.
 
-I'm a dedicated Software Engineer. I enjoy building robust, scalable applications that solve real-world problems. I specialize in Python, JavaScript, Django, Flask, and more.
+---
 
-## Skills
+### 🛠 Tech Stack & Expertise
+*   **Languages:** JavaScript, TypeScript, Python (Django, FastAPI), Go.
+*   **Frontend:** React, Next.js, Vue.js.
+*   **Backend & Architecture:** Serverless Architecture, AWS Lambda, Microservices, Event-Driven Design.
+*   **Data & Storage:** PostgreSQL (Schema Design & Optimization), MySQL, Redis.
+*   **DevOps & Tools:** Docker, CI/CD Pipelines.
+*   **Domain Expertise:** Financial Systems (Wallet/Savings), Payment Gateways, KYC & Loan Scoring Engines.
 
-- **Languages:** Python, JavaScript, HTML, CSS, Go
-- **Frameworks:** Django, Flask, Flutter
-- **Databases:** PostgreSQL, MySQL
-- **ORM Technology:** SQLAlchemy
-  
-## Contact
+---
 
-Feel free to reach out if you're interested in collaboration or have any questions!
+### 🚀 Professional Highlights
+*   **Full-Lifecycle Ownership:** Experienced in taking features from ideation to delivery, working closely with product and design teams.
+*   **FinTech Focus:** Architected high-volume transaction systems with a focus on uptime, security, and idempotency.
+*   **Scalability:** Proven track record of optimizing data pipelines and API performance for high-traffic environments.
 
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oluwadamilare-oguntuga-179aa3216/)
-- [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](01.abayomidare@gmail.com)
+---
 
-[![Abayomi's GitHub stats](https://github-readme-stats.vercel.app/api?username=abayomiDare&show_icons=true&theme=radical)](https://github.com/abayomiDare/github-readme-stats)
+### 📫 Connect with me
+I am always open to discussing new engineering challenges, FinTech architecture, or potential collaborations.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abayomiDare&&show_icons=true&theme=radical&layout=compact)](https://github.com/abayomiDare/github-readme-stats)
+*   [**LinkedIn**](https://www.linkedin.com/in/oluwadamilare-oguntuga-179aa3216/)
+*   **Email:** [abayomidare.oguntuga@gmail.com](mailto:abayomidare.oguntuga@gmail.com)
+
+---
+
+### 📊 GitHub Stats
+*(Tip: Keep your existing badges below here if you wish to show them)*
+
+![Abayomi's GitHub stats](https://github-readme-stats.vercel.app/api?username=abayomiDare&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abayomiDare&show_icons=true&theme=radical&layout=compact)
