@@ -1,36 +1,54 @@
-# Hi, I'm Oluwadamilare Oguntuga 👋
+# Hi, I’m Oluwadamilare 👋
 
-I am a **Senior Full Stack Engineer** and **System Architect** with over 6 years of experience. I specialize in building scalable, secure, and user-centric FinTech platforms. I enjoy bridging the gap between complex backend systems and intuitive frontend experiences to deliver real-world impact.
+I’m a **backend-focused Software Engineer** building reliable financial and SaaS systems with **Python, Django, PostgreSQL, Redis, TypeScript, and Vue.js**. My work spans API design, transaction-heavy workflows, data modelling, asynchronous processing, performance optimisation, and production delivery.
 
----
+I’m also building **[Klasyn](https://klasyn.app)**, a multi-tenant school management SaaS platform that I own across backend architecture, frontend integration, and production deployment.
 
-### 🛠 Tech Stack & Expertise
-*   **Languages:** JavaScript, TypeScript, Python (Django, FastAPI), Go.
-*   **Frontend:** React, Next.js, Vue.js.
-*   **Backend & Architecture:** Serverless Architecture, AWS Lambda, Microservices, Event-Driven Design.
-*   **Data & Storage:** PostgreSQL (Schema Design & Optimization), MySQL, Redis.
-*   **DevOps & Tools:** Docker, CI/CD Pipelines.
-*   **Domain Expertise:** Financial Systems (Wallet/Savings), Payment Gateways, KYC & Loan Scoring Engines.
+## What I Work On
 
----
+- Backend architecture and REST APIs
+- Financial transaction, wallet, lending, and payment workflows
+- PostgreSQL schema design and query optimisation
+- Async processing with Celery and Redis
+- Multi-tenant SaaS architecture and RBAC
+- Production deployment, reliability, and API integration
 
-### 🚀 Professional Highlights
-*   **Full-Lifecycle Ownership:** Experienced in taking features from ideation to delivery, working closely with product and design teams.
-*   **FinTech Focus:** Architected high-volume transaction systems with a focus on uptime, security, and idempotency.
-*   **Scalability:** Proven track record of optimizing data pipelines and API performance for high-traffic environments.
+## Featured Project
 
----
+### [Klasyn](https://klasyn.app)
+**Multi-tenant school management SaaS platform**
 
-### 📫 Connect with me
-I am always open to discussing new engineering challenges, FinTech architecture, or potential collaborations.
+`Python` `Django` `PostgreSQL` `Redis` `Celery` `Vue.js` `TypeScript` `Nginx`
 
-*   [**LinkedIn**](https://www.linkedin.com/in/oluwadamilare-oguntuga-179aa3216/)
-*   **Email:** [abayomidare.oguntuga@gmail.com](mailto:abayomidare.oguntuga@gmail.com)
+- Designed the multi-tenant backend architecture, tenant routing, authentication/RBAC, onboarding, and core school-management workflows.
+- Built and integrated the Vue.js frontend with the Django API.
+- Deployed and operated the application with PostgreSQL, Redis/Celery, Nginx/Gunicorn, HTTPS, health checks, and a controlled release/migration workflow.
 
----
+## Professional Engineering Highlights
 
-### 📊 GitHub Stats
-*(Tip: Keep your existing badges below here if you wish to show them)*
+- Built backend systems for **wallet operations, spend management, lending, KYC, merchant risk, and payment integrations**.
+- Reduced payroll processing latency by **40%** through query optimisation and caching improvements.
+- Built webhook reconciliation workflows for reliable asynchronous payment-status processing.
+- Worked across backend and frontend boundaries using **Django, Vue.js, TypeScript, PostgreSQL, and Redis**.
+
+## Core Stack
+
+**Backend:** Python, Django, FastAPI, REST APIs, Celery  
+**Frontend:** Vue.js, TypeScript, JavaScript  
+**Data:** PostgreSQL, MySQL, Redis  
+**Infrastructure:** Docker, AWS, DigitalOcean, Nginx, Gunicorn, CI/CD  
+**Domain:** FinTech, Payments, Wallets, Lending, KYC, Multi-tenant SaaS
+
+## Current Focus
+
+I’m expanding my TypeScript backend and React ecosystem experience through a small **Node.js + NestJS + Next.js** SaaS project. I keep learning technologies separate from my core stack until I can demonstrate them in a working project.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/oluwadamilare-oguntuga-179aa3216/)
+- [Email](mailto:abayomidare.oguntuga@gmail.com)
+
+## GitHub Stats
 
 ![Abayomi's GitHub stats](https://github-readme-stats.vercel.app/api?username=abayomiDare&show_icons=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abayomiDare&show_icons=true&theme=radical&layout=compact)
