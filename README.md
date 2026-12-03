@@ -26,7 +26,6 @@ An independently built cleaning-service website using Next.js, React and TypeScr
 
 - **Liberty Assured:** Django/DRF work within team-built payments, lending and spend-management systems, including integrations, transaction consistency and background processing. I also contributed to Liberty Lotto's POS, USSD and game-related backend workflows.
 - **Smart Score:** Telecom data ingestion and processing, including Python/AsyncIO SFTP workflows to clean, normalize and persist records.
-- **Ryghtrade:** Django APIs for USSD lending, loan processing, KYC verification and Remita salary-deduction repayment integration.
 - **Upstage PrepMaster:** Contributions to practice sessions, questions and related generation workflows within a larger assessment product.
 
 These platforms were collaborative efforts. My [portfolio](https://iam-oluwadamilare.vercel.app/) provides more context on selected projects and my contributions.
